@@ -1,13 +1,18 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Mohit Kumar Patnaik — Siemens Graduate Program Applicant | Digital Industries Automation, Sales EMEA</title>
-  <meta name="description" content="Mohit Kumar Patnaik — Siemens Graduate Program Applicant for Digital Industries – Automation, Sales EMEA. Working Student in IT Business Informatics with experience in proposal automation, AI adoption and multi-country support." />
+
+  <title>Mohit Kumar Patnaik | Siemens Graduate Program | Software-defined Automation &amp; Product Portfolio Management</title>
+
+  <meta name="description" content="Mohit Kumar Patnaik. Siemens Graduate Program applicant, Job ID 529977. Software product ownership, industrial digitalization, AI adoption, systems integration and international delivery." />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
   <style>
     :root {
       color-scheme: light;
@@ -27,10 +32,6 @@
       --teal-600: #12a99a;
       --on-dark: #e9f1f9;
       --on-dark-2: #a9bdd2;
-      --on-dark-line: rgba(255, 255, 255, .10);
-      --shadow-sm: 0 1px 2px rgba(10, 27, 43, .06), 0 1px 3px rgba(10, 27, 43, .05);
-      --shadow-md: 0 10px 30px -12px rgba(10, 27, 43, .22);
-      --shadow-lg: 0 30px 60px -24px rgba(8, 22, 39, .45);
       --maxw: 1120px;
       --radius: 16px;
       --head-h: 66px;
@@ -38,206 +39,1216 @@
       --f-body: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
       box-sizing: border-box;
     }
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--head-h) + 18px); }
-    body { margin: 0; font-family: var(--f-body); color: var(--ink); background: var(--bg); line-height: 1.6; -webkit-font-smoothing: antialiased; }
-    a { color: inherit; text-decoration: none; }
-    h1, h2, h3, h4 { font-family: var(--f-display); font-weight: 600; line-height: 1.12; margin: 0; color: var(--ink); }
-    p { margin: 0; }
-    .wrap { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: clamp(20px, 5vw, 40px); }
-    header.site { position: sticky; top: 0; z-index: 50; height: var(--head-h); display: flex; align-items: center; background: rgba(245, 248, 252, .72); backdrop-filter: blur(14px); border-bottom: 1px solid transparent; }
-    .nav { display: flex; align-items: center; justify-content: space-between; width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: clamp(20px, 5vw, 40px); }
-    .brand { display: flex; align-items: center; gap: 11px; font-family: var(--f-display); font-weight: 700; }
-    .brand .mono { width: 34px; height: 34px; border-radius: 9px; display: grid; place-items: center; background: linear-gradient(150deg, var(--navy-700), var(--navy-900)); color: #fff; font-size: 13px; }
-    .brand .mono b { color: var(--teal); }
-    .nav-links { display: flex; align-items: center; gap: 4px; }
-    .nav-links a.link { font-size: 14.5px; font-weight: 500; color: var(--ink-2); padding: 9px 13px; border-radius: 9px; }
-    .nav-links a.link:hover { color: var(--ink); background: var(--surface-2); }
-    .section-pad { padding-block: clamp(64px, 9vw, 110px); }
-    .eyebrow { display: inline-flex; align-items: center; gap: 9px; font-size: 13px; font-weight: 600; color: var(--teal-600); margin-bottom: 16px; }
-    .eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--teal); }
-    .section-title { font-size: clamp(26px, 4vw, 38px); }
-    .section-lead { color: var(--ink-2); font-size: clamp(16px, 2vw, 18px); max-width: 62ch; margin-top: 14px; }
-    .hero { background: linear-gradient(165deg, var(--navy-900) 0%, #0a1e33 60%, #081627 100%); color: var(--on-dark); padding: clamp(56px, 9vw, 96px) 0 clamp(64px, 10vw, 108px); }
-    .hero h1 { color: #fff; font-size: clamp(38px, 6vw, 62px); font-weight: 700; }
-    .hero .role { font-family: var(--f-display); font-weight: 600; font-size: clamp(18px, 2.6vw, 23px); color: var(--teal); margin-top: 14px; }
-    .hero .role .sep { color: var(--on-dark-2); margin-inline: 10px; }
-    .hero p.pitch { color: var(--on-dark-2); font-size: clamp(16px, 2vw, 18px); max-width: 58ch; margin-top: 22px; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
-    .btn { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; font-size: 15px; padding: 13px 20px; border-radius: 12px; }
-    .btn-primary { background: var(--teal); color: #04231f; }
-    .about-grid { display: grid; grid-template-columns: 1.4fr .9fr; gap: clamp(28px, 4vw, 56px); }
-    .about-body p { color: var(--ink-2); font-size: 16.5px; }
-    .about-body p + p { margin-top: 16px; }
-    .facts { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 20px; }
-    .fact { display: flex; align-items: center; gap: 14px; padding: 15px 0; }
-    .fact + .fact { border-top: 1px solid var(--line); }
-    .job { display: grid; grid-template-columns: 210px 1fr; gap: clamp(20px, 4vw, 48px); padding-bottom: 40px; }
-    .job-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px clamp(20px, 3vw, 30px); }
-    .job-card ul { list-style: none; margin: 16px 0 0; padding: 0; }
-    .job-card li { position: relative; padding-left: 22px; color: var(--ink-2); font-size: 15px; margin-top: 11px; }
-    .job-card li::before { content: ""; position: absolute; left: 2px; top: 9px; width: 7px; height: 7px; background: var(--teal); transform: rotate(45deg); }
-    .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 44px; }
-    .skill-cat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
-    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-    .chip { font-size: 13.5px; font-weight: 500; color: var(--ink-2); background: var(--surface-2); border: 1px solid var(--line); padding: 6px 12px; border-radius: 9px; }
-    .edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 44px; }
-    .edu-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
-    .contact { background: linear-gradient(160deg, var(--navy-800), var(--navy-900)); color: var(--on-dark); }
-    footer.site { padding: 24px 0; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--head-h) + 18px);
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--f-body);
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--f-display);
+      font-weight: 600;
+      line-height: 1.12;
+      margin: 0;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--maxw);
+      margin-inline: auto;
+      padding-inline: clamp(20px, 5vw, 40px);
+    }
+
+    header.site {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      height: var(--head-h);
+      display: flex;
+      align-items: center;
+      background: rgba(245, 248, 252, .85);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      max-width: var(--maxw);
+      margin-inline: auto;
+      padding-inline: clamp(20px, 5vw, 40px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-family: var(--f-display);
+      font-weight: 700;
+    }
+
+    .brand .mono {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(150deg, var(--navy-700), var(--navy-900));
+      color: #fff;
+      font-size: 13px;
+    }
+
+    .brand .mono b {
+      color: var(--teal);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav-links a.link {
+      font-size: 14.5px;
+      font-weight: 500;
+      color: var(--ink-2);
+      padding: 9px 13px;
+      border-radius: 9px;
+    }
+
+    .nav-links a.link:hover {
+      color: var(--ink);
+      background: var(--surface-2);
+    }
+
+    .section-pad {
+      padding-block: clamp(64px, 9vw, 110px);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--teal-600);
+      margin-bottom: 16px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 22px;
+      height: 2px;
+      background: var(--teal);
+    }
+
+    .section-title {
+      font-size: clamp(26px, 4vw, 38px);
+    }
+
+    .section-lead {
+      color: var(--ink-2);
+      font-size: clamp(16px, 2vw, 18px);
+      max-width: 62ch;
+      margin-top: 14px;
+    }
+
+    .hero {
+      background: linear-gradient(
+        165deg,
+        var(--navy-900) 0%,
+        #0a1e33 60%,
+        #081627 100%
+      );
+      color: var(--on-dark);
+      padding: clamp(56px, 9vw, 96px) 0 clamp(64px, 10vw, 108px);
+    }
+
+    .hero h1 {
+      color: #fff;
+      font-size: clamp(38px, 6vw, 62px);
+      font-weight: 700;
+    }
+
+    .hero .role {
+      font-family: var(--f-display);
+      font-weight: 600;
+      font-size: clamp(18px, 2.6vw, 23px);
+      color: var(--teal);
+      margin-top: 14px;
+    }
+
+    .hero .role .sep {
+      color: var(--on-dark-2);
+      margin-inline: 10px;
+    }
+
+    .hero p.pitch {
+      color: var(--on-dark-2);
+      font-size: clamp(16px, 2vw, 18px);
+      max-width: 65ch;
+      margin-top: 22px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 13px 20px;
+      border-radius: 12px;
+      transition: opacity .2s ease;
+    }
+
+    .btn:hover {
+      opacity: .85;
+    }
+
+    .btn-primary {
+      background: var(--teal);
+      color: #04231f;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 1px solid rgba(255,255,255,.2);
+    }
+
+    .hero-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px 36px;
+      margin-top: 32px;
+    }
+
+    .hero-metrics div {
+      border-left: 2px solid var(--teal);
+      padding-left: 14px;
+    }
+
+    .hero-metrics strong {
+      display: block;
+      font-family: var(--f-display);
+      font-size: clamp(24px, 3.2vw, 36px);
+      color: #fff;
+      line-height: 1.15;
+    }
+
+    .hero-metrics span {
+      display: block;
+      font-size: 13px;
+      color: var(--on-dark-2);
+      margin-top: 6px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.4fr .9fr;
+      gap: clamp(28px, 4vw, 56px);
+    }
+
+    .about-body p {
+      color: var(--ink-2);
+      font-size: 16.5px;
+    }
+
+    .about-body p + p {
+      margin-top: 16px;
+    }
+
+    .facts {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 8px 20px;
+    }
+
+    .fact {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 15px 0;
+    }
+
+    .fact + .fact {
+      border-top: 1px solid var(--line);
+    }
+
+    .fact-label {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .fact-value {
+      font-weight: 600;
+    }
+
+    .job {
+      display: grid;
+      grid-template-columns: 210px 1fr;
+      gap: clamp(20px, 4vw, 48px);
+      padding-bottom: 40px;
+    }
+
+    .job:last-child {
+      padding-bottom: 0;
+    }
+
+    .job-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px clamp(20px, 3vw, 30px);
+    }
+
+    .job-card ul {
+      list-style: none;
+      margin: 16px 0 0;
+      padding: 0;
+    }
+
+    .job-card li {
+      position: relative;
+      padding-left: 22px;
+      color: var(--ink-2);
+      font-size: 15px;
+      margin-top: 11px;
+    }
+
+    .job-card li::before {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 9px;
+      width: 7px;
+      height: 7px;
+      background: var(--teal);
+      transform: rotate(45deg);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 44px;
+    }
+
+    .skill-cat {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .chip {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink-2);
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      padding: 6px 12px;
+      border-radius: 9px;
+    }
+
+    .edu-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 44px;
+    }
+
+    .edu-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .project-tag {
+      color: var(--teal-600);
+      font-weight: 600;
+      font-size: 13px;
+    }
+
+    .project-copy {
+      color: var(--ink-2);
+      font-size: 15px;
+      margin-top: 14px;
+    }
+
+    .project-link {
+      display: inline-block;
+      margin-top: 20px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy-600);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .learning-panel {
+      margin-top: 20px;
+      padding: 24px;
+      border-left: 3px solid var(--teal-600);
+      background: var(--surface-2);
+      border-radius: 0 12px 12px 0;
+    }
+
+    .learning-panel p {
+      margin-top: 10px;
+      color: var(--ink-2);
+    }
+
+    .contact {
+      background: linear-gradient(
+        160deg,
+        var(--navy-800),
+        var(--navy-900)
+      );
+      color: var(--on-dark);
+    }
+
+    footer.site {
+      padding: 24px 0;
+      border-top: 1px solid var(--line);
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--teal-600);
+      outline-offset: 4px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .nav-links a.link {
+        padding: 7px 8px;
+        font-size: 13px;
+      }
+    }
+
     @media (max-width: 760px) {
-      .about-grid, .job, .edu-grid, .skills-grid { grid-template-columns: 1fr; }
-      .nav-links { display: none; }
+      .about-grid,
+      .job,
+      .edu-grid,
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero-metrics {
+        gap: 24px;
+      }
     }
   </style>
 </head>
+
 <body>
+
   <header class="site" id="header">
     <div class="nav">
+
       <a class="brand" href="#top">
         <span class="mono">M<b>P</b></span>
         <span class="name-wrap">Mohit Kumar Patnaik</span>
       </a>
-      <nav class="nav-links">
+
+      <nav class="nav-links" aria-label="Main navigation">
         <a class="link" href="#about">About</a>
         <a class="link" href="#experience">Experience</a>
+        <a class="link" href="#projects">Projects</a>
         <a class="link" href="#skills">Skills</a>
         <a class="link" href="#education">Education</a>
         <a class="link" href="#contact">Contact</a>
       </nav>
+
     </div>
   </header>
 
   <main id="top">
+
+    <!-- HERO -->
+
     <section class="hero">
       <div class="wrap">
+
         <h1>Mohit Kumar Patnaik</h1>
-        <div class="role">Siemens Graduate Program Applicant <span class="sep">·</span> Digital Industries — Automation, Sales EMEA</div>
-        <p class="pitch">Working Student in IT Business Informatics supporting sales and proposal teams. Built a proposal generator used across multiple offices and helped colleagues adopt AI tools. Open to relocation to Erlangen and an eight-month assignment abroad.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="mailto:patnaikmohit.mp@gmail.com">Email me</a>
-          <a class="btn" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,.2)" href="https://www.linkedin.com/in/mohit-kumar-patnaik-7b8898191" target="_blank">LinkedIn</a>
+
+        <div class="role">
+          Siemens Graduate Program Applicant
+          <span class="sep">·</span>
+          Software-defined Automation &amp; Product Portfolio Management
         </div>
+
+        <p class="pitch">
+          Final-year M.Sc. High Integrity Systems student with practical
+          experience in industrial digitalization, software product
+          ownership and AI adoption. Independently delivered applications
+          for international engineering and business teams. Applying to
+          Siemens Digital Industries Automation (Job ID 529977).
+        </p>
+
+        <div class="hero-metrics" aria-label="Selected professional achievements">
+
+          <div>
+            <strong>90+</strong>
+            <span>Colleagues supported</span>
+          </div>
+
+          <div>
+            <strong>€45,000</strong>
+            <span>Potential IT savings identified</span>
+          </div>
+
+          <div>
+            <strong>40%</strong>
+            <span>Faster procedure lookup</span>
+          </div>
+
+        </div>
+
+        <div class="hero-actions">
+
+          <a class="btn btn-primary" href="#experience">
+            Explore my experience
+          </a>
+
+          <a class="btn btn-outline"
+             href="mailto:patnaikmohit.mp@gmail.com">
+            Email me
+          </a>
+
+          <a class="btn btn-outline"
+             href="https://www.linkedin.com/in/mohit-kumar-patnaik-7b8898191"
+             target="_blank"
+             rel="noopener noreferrer">
+            LinkedIn
+          </a>
+
+        </div>
+
       </div>
     </section>
+
+    <!-- ABOUT -->
 
     <section id="about" class="section-pad">
       <div class="wrap">
+
         <span class="eyebrow">ABOUT</span>
-        <h2 class="section-title">Supporting sales teams with digital tools and AI adoption.</h2>
+
+        <h2 class="section-title">
+          Building software products for industrial teams.
+        </h2>
+
         <div class="about-grid" style="margin-top:32px">
+
           <div class="about-body">
-            <p>I am finishing an M.Sc. in High Integrity Systems (Computer Science) at Frankfurt University of Applied Sciences and work as a Working Student – IT Business Informatics at Air Liquide. I support sales and proposal teams by building tools that connect SAP data with Google Workspace and by helping colleagues use AI agents.</p>
-            <p>Being the single technical person for offices in Frankfurt, CRT, KRK, Houston, Kobe and Hangzhou taught me how important clear communication and change management are when introducing new tools. I want to use this experience in Sales EMEA to help industrial customers decide where automation and future technologies create real value.</p>
+
+            <p>
+              I am completing an M.Sc. in High Integrity Systems at
+              Frankfurt University of Applied Sciences. At Air Liquide
+              Engineering &amp; Construction, I joined in a greenfield
+              working-student role and independently initiated enterprise
+              software products, translating engineering and commercial
+              requirements into practical solutions.
+            </p>
+
+            <p>
+              Taking applications from initial requirements to international
+              deployment and ongoing support has taught me how to balance
+              technical feasibility, business value and user needs.
+            </p>
+
+            <p>
+              I also help experienced engineering and business colleagues
+              who are new to AI understand agent-based workflows, formulate
+              effective questions and verify AI-generated responses against
+              original technical procedures.
+            </p>
+
+            <p>
+              I want to build on this experience in software-defined
+              automation and product portfolio management, exploring how
+              modern software engineering practices can improve industrial
+              automation and how new technologies can be developed,
+              validated and adopted by industrial customers.
+            </p>
+
           </div>
+
           <aside class="facts">
-            <div class="fact"><div><div style="font-size:12.5px;color:var(--muted)">Current role</div><div style="font-weight:600">Working Student – IT Business Informatics</div></div></div>
-            <div class="fact"><div><div style="font-size:12.5px;color:var(--muted)">Based in</div><div style="font-weight:600">Frankfurt am Main, Germany</div></div></div>
-            <div class="fact"><div><div style="font-size:12.5px;color:var(--muted)">Open to</div><div style="font-weight:600">Relocation to Erlangen + 8-month assignment abroad</div></div></div>
-            <div class="fact"><div><div style="font-size:12.5px;color:var(--muted)">Languages</div><div>English (IELTS 7) · German (A2 → B1) · Hindi (native)</div></div></div>
+
+            <div class="fact">
+              <div>
+                <div class="fact-label">Current role</div>
+                <div class="fact-value">
+                  Working Student – Software Engineer
+                  (IT Business Informatics)
+                </div>
+              </div>
+            </div>
+
+            <div class="fact">
+              <div>
+                <div class="fact-label">Based in</div>
+                <div class="fact-value">
+                  Frankfurt am Main, Germany
+                </div>
+              </div>
+            </div>
+
+            <div class="fact">
+              <div>
+                <div class="fact-label">Mobility</div>
+                <div class="fact-value">
+                  Open to Erlangen and an eight-month international assignment
+                </div>
+              </div>
+            </div>
+
+            <div class="fact">
+              <div>
+                <div class="fact-label">Academic status</div>
+                <div class="fact-value">
+                  Coursework completed; master's thesis ongoing
+                </div>
+              </div>
+            </div>
+
+            <div class="fact">
+              <div>
+                <div class="fact-label">Languages</div>
+                <div>
+                  English (fluent, IELTS 7.0)<br />
+                  German (A2, progressing towards B1)<br />
+                  Hindi (native)
+                </div>
+              </div>
+            </div>
+
           </aside>
+
         </div>
+
       </div>
     </section>
 
-    <section id="experience" class="section-pad" style="background:var(--surface-2)">
+    <!-- PROFESSIONAL EXPERIENCE -->
+
+    <section id="experience"
+             class="section-pad"
+             style="background:var(--surface-2)">
+
       <div class="wrap">
+
         <span class="eyebrow">PROFESSIONAL EXPERIENCE</span>
-        <h2 class="section-title">Where I've built and supported teams.</h2>
+
+        <h2 class="section-title">
+          Software delivery, business value and user adoption.
+        </h2>
+
         <div style="margin-top:44px">
+
+          <!-- AIR LIQUIDE -->
+
           <article class="job">
+
             <div>
-              <div style="font-weight:600;color:var(--navy-700)">Feb 2024 – Present</div>
-              <div style="color:var(--muted);font-size:13.5px;margin-top:4px">Frankfurt am Main, Germany</div>
+              <div style="font-weight:600;color:var(--navy-700)">
+                Feb 2024 – Present
+              </div>
+
+              <div style="color:var(--muted);font-size:13.5px;margin-top:4px">
+                Frankfurt am Main, Germany
+              </div>
             </div>
+
             <div class="job-card">
-              <h3>Working Student – IT Business Informatics</h3>
-              <div style="color:var(--teal-600);font-weight:600;margin-top:6px">Air Liquide Global E&C Solutions</div>
+
+              <h3>
+                Working Student – Software Engineer
+                (IT Business Informatics)
+              </h3>
+
+              <div style="color:var(--teal-600);font-weight:600;margin-top:6px">
+                Air Liquide Global E&amp;C Solutions
+              </div>
+
               <ul>
-                <li>Built a <b>proposal generator</b> for sales engineers, bid managers, proposal managers, commercial leads and engineering teams. Connected SAP data with Google Workspace so users could generate proposal documents, route approvals and track status. First deployed for Frankfurt (FFM), CRT, KRK and Houston (US); later extended to Kobe and Hangzhou.</li>
-                <li>Served as the <b>sole technical point of contact</b> across seven offices for 90+ colleagues in seven teams across four countries.</li>
-                <li>Led <b>change management</b> for AI adoption: explained complex technical terms in plain language to older colleagues and showed them how to ask an agent a question and check the answer against an internal procedure.</li>
-                <li>Built an AI assistant in Python with LangGraph, Gemini and FAISS. Engineers and HSE staff used it to find internal procedures <b>40% faster</b>.</li>
-                <li>Identified <b>EUR 45,000 (18%) in potential IT savings</b> by analysing cloud spending with Python and SQL.</li>
+
+                <li>
+                  <b>Software product ownership:</b>
+                  Joined in a greenfield role and independently initiated
+                  the Global Proposal Number and Governance Platform.
+                  Integrated SAP data with Google Workspace and translated
+                  commercial and engineering requirements into standardized
+                  business rules, approval workflows and digital processes.
+                </li>
+
+                <li>
+                  <b>International product delivery:</b>
+                  Expanded the platform from Frankfurt to Krakow, Charenton,
+                  Houston, Hangzhou, Kobe and Singapore, adapting technical
+                  solutions to local requirements and coordinating testing,
+                  deployment and user adoption.
+                </li>
+
+                <li>
+                  <b>Product lifecycle and stakeholder management:</b>
+                  Served as the sole technical point of contact for 90+
+                  colleagues across seven teams. Coordinated requirements,
+                  user acceptance testing, technical demonstrations,
+                  changing business priorities and ongoing application support.
+                </li>
+
+                <li>
+                  <b>Change management for AI adoption:</b>
+                  Introduced AI agents to experienced engineering and
+                  business colleagues unfamiliar with AI. Explained complex
+                  technical concepts in plain language, demonstrated
+                  practical applications and showed users how to formulate
+                  questions and verify outputs against source procedures.
+                </li>
+
+                <li>
+                  <b>Business understanding and cost analysis:</b>
+                  Developed a Python and SQL-based IT cost analysis platform
+                  that identified approximately €45,000 (18%) in potential
+                  IT savings across four countries.
+                </li>
+
+                <li>
+                  <b>Operational efficiency:</b>
+                  Developed procurement document automation that reduced
+                  NDA preparation time by 50%, translating procurement
+                  and legal requirements into standardized digital workflows.
+                </li>
+
+                <li>
+                  <b>Modern software engineering:</b>
+                  Implemented a repeatable Jenkins CI/CD workflow covering
+                  software builds, automated testing, Docker image publishing
+                  and Kubernetes deployment on Linux virtual machines.
+                </li>
+
+                <li>
+                  <b>Enterprise integration and reliability:</b>
+                  Investigated Workday API synchronization issues,
+                  diagnosed integration problems and implemented
+                  corrective changes.
+                </li>
+
               </ul>
+
             </div>
           </article>
+
+          <!-- PUBLICIS SAPIENT -->
+
+          <article class="job">
+
+            <div>
+
+              <div style="font-weight:600;color:var(--navy-700)">
+                Jan 2022 – Jan 2023
+              </div>
+
+              <div style="color:var(--muted);font-size:13.5px;margin-top:4px">
+                Bengaluru, India
+              </div>
+
+            </div>
+
+            <div class="job-card">
+
+              <h3>
+                Junior Associate Technology
+                (Internship to Full-time)
+              </h3>
+
+              <div style="color:var(--teal-600);font-weight:600;margin-top:6px">
+                Publicis Sapient
+              </div>
+
+              <ul>
+
+                <li>
+                  Delivered <b>10 production features</b> for enterprise
+                  clients, including a European investment firm,
+                  using React, TypeScript, REST APIs and Agile development.
+                </li>
+
+                <li>
+                  Built <b>15 reusable software components</b>,
+                  supporting maintainability and consistent
+                  application development.
+                </li>
+
+                <li>
+                  Contributed to code reviews, automated testing
+                  and engineering quality practices, achieving
+                  <b>75% Jest test coverage</b>.
+                </li>
+
+              </ul>
+
+            </div>
+
+          </article>
+
         </div>
+
       </div>
     </section>
 
-    <section id="skills" class="section-pad">
+    <!-- SELECTED PROJECTS -->
+
+    <section id="projects" class="section-pad">
       <div class="wrap">
-        <span class="eyebrow">SKILLS</span>
-        <h2 class="section-title">Toolkit.</h2>
-        <div class="skills-grid">
-          <div class="skill-cat">
-            <h3>Programming languages</h3>
+
+        <span class="eyebrow">SELECTED PROJECTS</span>
+
+        <h2 class="section-title">
+          Applied AI and data analytics.
+        </h2>
+
+        <p class="section-lead">
+          Selected projects demonstrating independent initiative,
+          technical implementation, structured validation and
+          practical business applications.
+        </p>
+
+        <div class="edu-grid">
+
+          <!-- NEXUS -->
+
+          <article class="edu-card">
+
+            <div class="project-tag">
+              Independent initiative · Internal AI assistant
+            </div>
+
+            <h3 style="margin-top:12px">
+              NEXUS: Agentic RAG Knowledge Assistant
+            </h3>
+
+            <p class="project-copy">
+              Independently proposed, designed and developed an agentic
+              RAG assistant using Python, LangGraph, Gemini and FAISS.
+              The application helps engineering and HSE colleagues
+              retrieve relevant information from internal procedures.
+            </p>
+
+            <p class="project-copy">
+              Integrated Langfuse tracing and LLM evaluation to inspect
+              intermediate steps, assess responses and improve agent
+              workflows, achieving approximately 40% faster procedure lookup.
+            </p>
+
+            <p class="project-copy">
+              Focused on responsible AI adoption through source-based
+              verification, human review and clear communication
+              of AI limitations.
+            </p>
+
             <div class="chips">
               <span class="chip">Python</span>
-              <span class="chip">JavaScript</span>
-              <span class="chip">SQL</span>
+              <span class="chip">LangGraph</span>
+              <span class="chip">Gemini</span>
+              <span class="chip">FAISS</span>
+              <span class="chip">Langfuse</span>
+              <span class="chip">LLM Evaluation</span>
+              <span class="chip">Agentic AI</span>
             </div>
-          </div>
-          <div class="skill-cat">
-            <h3>AI and Digital Experience</h3>
+
+            <a class="project-link"
+               href="https://docs.google.com/videos/d/1D1P-PMnzfU8OCkb5EkkiQLhH0rdSUZzYzZnSJq_ht2c/edit?scene=id.p#scene=id.p"
+               target="_blank"
+               rel="noopener noreferrer">
+              Watch project demonstration ↗
+            </a>
+
+          </article>
+
+          <!-- DATA PROCESSING PROJECT -->
+
+          <article class="edu-card">
+
+            <div class="project-tag">
+              University team project · Grade 1.0 · 10 ECTS
+            </div>
+
+            <h3 style="margin-top:12px">
+              Data Processing &amp; Analytics Platform
+            </h3>
+
+            <p class="project-copy">
+              Developed and validated eight Python/FastAPI and R
+              endpoints supporting data preparation and analysis
+              of up to 250,000 records.
+            </p>
+
+            <p class="project-copy">
+              Implemented data cleaning, missing-value imputation,
+              categorical encoding, transformation, clustering
+              and embedding-based similarity analysis.
+            </p>
+
+            <p class="project-copy">
+              The project combined software engineering,
+              structured data processing, technical validation
+              and collaboration within a university development team.
+            </p>
+
             <div class="chips">
-              <span class="chip">Generative AI</span>
-              <span class="chip">Retrieval-augmented generation</span>
-              <span class="chip">User acceptance testing</span>
+              <span class="chip">Python</span>
+              <span class="chip">FastAPI</span>
+              <span class="chip">R</span>
+              <span class="chip">Data Validation</span>
+              <span class="chip">Machine Learning</span>
+              <span class="chip">REST APIs</span>
             </div>
-          </div>
-          <div class="skill-cat" style="grid-column:1/-1">
-            <h3>Digital transformation</h3>
-            <div class="chips">
-              <span class="chip">Proposal automation</span>
-              <span class="chip">SAP data integration</span>
-              <span class="chip">Change management</span>
-              <span class="chip">User training</span>
-              <span class="chip">Cost analysis</span>
-            </div>
-          </div>
+
+          </article>
+
         </div>
+
       </div>
     </section>
 
-    <section id="education" class="section-pad" style="background:var(--surface-2)">
+    <!-- SKILLS -->
+
+    <section id="skills"
+             class="section-pad"
+             style="background:var(--surface-2)">
+
       <div class="wrap">
-        <span class="eyebrow">EDUCATION</span>
-        <h2 class="section-title">Academic foundation.</h2>
-        <div class="edu-grid">
-          <article class="edu-card">
-            <div style="font-weight:600;color:var(--teal-600);font-size:13px">Oct 2023 – Present</div>
-            <h3 style="margin-top:12px">M.Sc. High Integrity Systems (Computer Science)</h3>
-            <div style="color:var(--ink-2);margin-top:6px">Frankfurt University of Applied Sciences</div>
-            <div style="color:var(--muted);font-size:13.5px;margin-top:8px">Frankfurt am Main, Germany</div>
-          </article>
-          <article class="edu-card">
-            <div style="font-weight:600;color:var(--teal-600);font-size:13px">2018 – 2022</div>
-            <h3 style="margin-top:12px">B.E. Computer Science & Engineering</h3>
-            <div style="color:var(--ink-2);margin-top:6px">Sathyabama Institute of Science and Technology</div>
-            <div style="color:var(--muted);font-size:13.5px;margin-top:8px">Chennai, India</div>
-          </article>
+
+        <span class="eyebrow">SKILLS</span>
+
+        <h2 class="section-title">
+          Technical and business capabilities.
+        </h2>
+
+        <div class="skills-grid">
+
+          <div class="skill-cat">
+
+            <h3>Product &amp; business</h3>
+
+            <div class="chips">
+              <span class="chip">Internal Product Ownership</span>
+              <span class="chip">Software Product Lifecycle</span>
+              <span class="chip">Requirements Engineering</span>
+              <span class="chip">Stakeholder Management</span>
+              <span class="chip">Change Management</span>
+              <span class="chip">Technical Demonstrations</span>
+              <span class="chip">Business Value Analysis</span>
+              <span class="chip">Process Automation</span>
+              <span class="chip">Cross-functional Collaboration</span>
+              <span class="chip">User Adoption</span>
+            </div>
+
+          </div>
+
+          <div class="skill-cat">
+
+            <h3>Software engineering</h3>
+
+            <div class="chips">
+              <span class="chip">Python</span>
+              <span class="chip">TypeScript</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">SQL</span>
+              <span class="chip">React</span>
+              <span class="chip">Next.js</span>
+              <span class="chip">FastAPI</span>
+              <span class="chip">REST APIs</span>
+              <span class="chip">SAP Integration</span>
+              <span class="chip">Systems Integration</span>
+              <span class="chip">Automated Testing</span>
+              <span class="chip">User Acceptance Testing</span>
+            </div>
+
+          </div>
+
+          <div class="skill-cat">
+
+            <h3>AI &amp; data</h3>
+
+            <div class="chips">
+              <span class="chip">Agentic AI</span>
+              <span class="chip">Generative AI</span>
+              <span class="chip">Large Language Models</span>
+              <span class="chip">RAG</span>
+              <span class="chip">LangGraph</span>
+              <span class="chip">LangChain</span>
+              <span class="chip">Langfuse</span>
+              <span class="chip">LLM Evaluation</span>
+              <span class="chip">Data Analytics</span>
+              <span class="chip">Responsible AI Adoption</span>
+            </div>
+
+          </div>
+
+          <div class="skill-cat">
+
+            <h3>Cloud &amp; DevOps</h3>
+
+            <div class="chips">
+              <span class="chip">Git</span>
+              <span class="chip">Jenkins</span>
+              <span class="chip">GitHub Actions</span>
+              <span class="chip">CI/CD</span>
+              <span class="chip">Docker</span>
+              <span class="chip">Kubernetes</span>
+              <span class="chip">Linux</span>
+              <span class="chip">Google Cloud Platform</span>
+              <span class="chip">Google Cloud Run</span>
+            </div>
+
+          </div>
+
         </div>
+
+        <div class="learning-panel">
+
+          <h3>Development interests at Siemens</h3>
+
+          <p>
+            I am interested in developing expertise in SIMATIC AX,
+            Industrial Edge, software-defined automation, industrial AI,
+            IT/OT convergence and product portfolio strategy.
+          </p>
+
+          <p>
+            My existing software engineering and High Integrity Systems
+            background provides a foundation for exploring how modern
+            development methods, automated testing and reliable software
+            architectures can be applied to industrial automation.
+          </p>
+
+          <a class="project-link"
+             href="https://press.siemens.com/global/en/pressrelease/software-defined-automation-siemens-announces-major-milestone-simatic-ax-engineering"
+             target="_blank"
+             rel="noopener noreferrer">
+            Siemens SIMATIC AX portfolio development ↗
+          </a>
+
+        </div>
+
       </div>
     </section>
+
+    <!-- EDUCATION -->
+
+    <section id="education" class="section-pad">
+      <div class="wrap">
+
+        <span class="eyebrow">EDUCATION</span>
+
+        <h2 class="section-title">
+          Academic foundation.
+        </h2>
+
+        <div class="edu-grid">
+
+          <!-- MASTER'S DEGREE -->
+
+          <article class="edu-card">
+
+            <div style="font-weight:600;color:var(--teal-600);font-size:13px">
+              Oct 2023 – Present
+            </div>
+
+            <h3 style="margin-top:12px">
+              M.Sc. High Integrity Systems
+            </h3>
+
+            <div style="color:var(--ink-2);margin-top:6px">
+              Frankfurt University of Applied Sciences
+            </div>
+
+            <div style="color:var(--muted);font-size:13.5px;margin-top:8px">
+              Frankfurt am Main, Germany
+            </div>
+
+            <p class="project-copy">
+              90 ECTS completed. Coursework and examinations completed;
+              master's thesis ongoing.
+            </p>
+
+            <p class="project-copy">
+              <b>Selected academic grades</b>
+            </p>
+
+            <div class="chips">
+              <span class="chip">HIS Project: 1.0 (10 ECTS)</span>
+              <span class="chip">Mathematics Update: 1.0</span>
+              <span class="chip">Cloud Computing: 1.0</span>
+              <span class="chip">Standards &amp; Certification: 1.0</span>
+              <span class="chip">Advanced Real-Time Systems: 1.3</span>
+            </div>
+
+            <p class="project-copy">
+              Academic focus on reliable software systems,
+              safety-critical computing, system modelling,
+              real-time systems, cloud technologies
+              and software engineering.
+            </p>
+
+          </article>
+
+          <!-- BACHELOR'S DEGREE -->
+
+          <article class="edu-card">
+
+            <div style="font-weight:600;color:var(--teal-600);font-size:13px">
+              2018 – 2022
+            </div>
+
+            <h3 style="margin-top:12px">
+              B.E. Computer Science &amp; Engineering
+            </h3>
+
+            <div style="color:var(--ink-2);margin-top:6px">
+              Sathyabama Institute of Science and Technology
+            </div>
+
+            <div style="color:var(--muted);font-size:13.5px;margin-top:8px">
+              Chennai, India
+            </div>
+
+            <p class="project-copy">
+              <b>First Class with Distinction (8.28/10)</b>
+            </p>
+
+            <div class="chips">
+              <span class="chip">Software Engineering</span>
+              <span class="chip">Data Structures</span>
+              <span class="chip">Java Programming</span>
+              <span class="chip">Machine Learning</span>
+              <span class="chip">Computer Networks</span>
+              <span class="chip">Database Systems</span>
+            </div>
+
+            <p class="project-copy">
+              International experience through postgraduate
+              studies in Germany since October 2023 and
+              professional collaboration across international
+              engineering centres.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
 
     <section id="contact" class="contact section-pad">
       <div class="wrap">
-        <span class="eyebrow" style="color:var(--teal)">CONTACT</span>
-        <h2 style="color:#fff">Open to Erlangen and international assignments.</h2>
-        <p style="color:var(--on-dark-2);margin-top:14px;max-width:52ch">Open to relocation to Erlangen and an eight-month assignment abroad. Email is the fastest way to reach me.</p>
+
+        <span class="eyebrow" style="color:var(--teal)">
+          CONTACT
+        </span>
+
+        <h2 class="section-title" style="color:#fff">
+          Open to Erlangen and international assignments.
+        </h2>
+
+        <p style="color:var(--on-dark-2);margin-top:14px;max-width:65ch">
+          Interested in contributing to Siemens Digital Industries
+          Automation through software engineering, digitalization,
+          AI adoption and business-oriented product development.
+          Open to relocation to Erlangen and the eight-month
+          international assignment.
+        </p>
+
         <div style="margin-top:28px;display:flex;gap:14px;flex-wrap:wrap">
-          <a class="btn btn-primary" href="mailto:patnaikmohit.mp@gmail.com">patnaikmohit.mp@gmail.com</a>
-          <a class="btn" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,.2)" href="https://www.linkedin.com/in/mohit-kumar-patnaik-7b8898191" target="_blank">LinkedIn</a>
+
+          <a class="btn btn-primary"
+             href="mailto:patnaikmohit.mp@gmail.com">
+            patnaikmohit.mp@gmail.com
+          </a>
+
+          <a class="btn btn-outline"
+             href="https://www.linkedin.com/in/mohit-kumar-patnaik-7b8898191"
+             target="_blank"
+             rel="noopener noreferrer">
+            LinkedIn
+          </a>
+
         </div>
-        <p style="margin-top:20px;color:var(--on-dark-2)">+49 152 1957 6753 · Frankfurt am Main, Germany</p>
+
+        <p style="margin-top:20px;color:var(--on-dark-2)">
+          +49 152 1957 6753 · Frankfurt am Main, Germany
+        </p>
+
       </div>
     </section>
+
   </main>
 
   <footer class="site">
-    <div class="wrap">© 2026 Mohit Kumar Patnaik · Siemens Graduate Program Applicant · Digital Industries – Automation, Sales EMEA</div>
+    <div class="wrap">
+      © 2026 Mohit Kumar Patnaik · Personal portfolio for Siemens
+      Graduate Program application 529977
+    </div>
   </footer>
+
 </body>
 </html>
